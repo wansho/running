@@ -459,8 +459,28 @@
       "source": "garmin",
       "start_lat": 31.86404555104673,
       "start_lng": 118.83966964669526
+    },
+    {
+      "run_id": 25273271151,
+      "name": "跑步",
+      "distance": 2175.949951171875,
+      "moving_time": 1136.0,
+      "elapsed_time": 1326.2889404296875,
+      "type": "running",
+      "type_id": 1,
+      "parent_type_id": 17,
+      "start_date": "2026-12-02 22:11:26",
+      "start_date_local": "2026-12-03 06:11:26",
+      "location_country": null,
+      "average_heartrate": 111.0,
+      "average_speed": 1.6410000324249268,
+      "pace": "8:42",
+      "summary_polyline": null,
+      "source": "garmin",
+      "start_lat": 31.863467451184988,
+      "start_lng": 118.84006728418171
     }
   ],
   "data_source": "garmin_sync",
-  "last_successful_sync_at": "2026-12-01 13:51:35 UTC"
+  "last_successful_sync_at": "2026-12-03 23:22:05 UTC"
 }
