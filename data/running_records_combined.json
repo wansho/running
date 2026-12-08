@@ -16013,6 +16013,26 @@
       "source": "garmin",
       "start_lat": 31.863467451184988,
       "start_lng": 118.84006728418171
+    },
+    {
+      "run_id": 25325356074,
+      "name": "南京市 跑步",
+      "distance": 1821.4300537109375,
+      "moving_time": 1135.0,
+      "elapsed_time": 1227.9659423828125,
+      "type": "running",
+      "type_id": 1,
+      "parent_type_id": 17,
+      "start_date": "2026-12-07 22:35:59",
+      "start_date_local": "2026-12-08 06:35:59",
+      "location_country": "南京市",
+      "average_heartrate": 109.0,
+      "average_speed": 1.4830000400543213,
+      "pace": "10:23",
+      "summary_polyline": null,
+      "source": "garmin",
+      "start_lat": 31.86254896223545,
+      "start_lng": 118.83786410093307
     }
   ],
   "data_source": "combined"
