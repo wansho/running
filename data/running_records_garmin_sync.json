@@ -557,8 +557,26 @@
       "pace": "9:45",
       "summary_polyline": null,
       "source": "garmin"
+    },
+    {
+      "run_id": 25458291859,
+      "name": "跑步机",
+      "distance": 2810.0,
+      "moving_time": 1856.4209899902344,
+      "elapsed_time": 3184.74609375,
+      "type": "treadmill_running",
+      "type_id": 18,
+      "parent_type_id": 1,
+      "start_date": "2026-12-20 23:08:20",
+      "start_date_local": "2026-12-21 07:08:20",
+      "location_country": null,
+      "average_heartrate": 116.0,
+      "average_speed": 0.8840000033378601,
+      "pace": "11:01",
+      "summary_polyline": null,
+      "source": "garmin"
     }
   ],
   "data_source": "garmin_sync",
-  "last_successful_sync_at": "2026-12-20 03:20:45 UTC"
+  "last_successful_sync_at": "2026-12-21 03:42:11 UTC"
 }
